@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "name": "Alba"
+  },
+  {
+    "id": 589,
+    "name": "Arad"
+  },
+  {
+    "id": 1122,
+    "name": "Arges"
+  },
+  {
+    "id": 1814,
+    "name": "Bacau"
+  },
+  {
+    "id": 2513,
+    "name": "Bihor"
+  },
+  {
+    "id": 3325,
+    "name": "Bistrita-Nasaud"
+  },
+  {
+    "id": 3747,
+    "name": "Botosani"
+  },
+  {
+    "id": 4231,
+    "name": "Braila"
+  },
+  {
+    "id": 4481,
+    "name": "Brasov"
+  },
+  {
+    "id": 12913,
+    "name": "Bucuresti"
+  },
+  {
+    "id": 4862,
+    "name": "Buzau"
+  },
+  {
+    "id": 5400,
+    "name": "Calarasi"
+  },
+  {
+    "id": 5676,
+    "name": "Caras-Severin"
+  },
+  {
+    "id": 6150,
+    "name": "Cluj"
+  },
+  {
+    "id": 6793,
+    "name": "Constanta"
+  },
+  {
+    "id": 7308,
+    "name": "Covasna"
+  },
+  {
+    "id": 7588,
+    "name": "Dambovita"
+  },
+  {
+    "id": 8114,
+    "name": "Dolj"
+  },
+  {
+    "id": 8747,
+    "name": "Galati"
+  },
+  {
+    "id": 9134,
+    "name": "Giurgiu"
+  },
+  {
+    "id": 9449,
+    "name": "Gorj"
+  },
+  {
+    "id": 9866,
+    "name": "Harghita"
+  },
+  {
+    "id": 10251,
+    "name": "Hunedoara"
+  },
+  {
+    "id": 10886,
+    "name": "Ialomita"
+  },
+  {
+    "id": 11169,
+    "name": "Iasi"
+  },
+  {
+    "id": 11830,
+    "name": "Ilfov"
+  },
+  {
+    "id": 12053,
+    "name": "Maramures"
+  },
+  {
+    "id": 12539,
+    "name": "Mehedinti"
+  },
+  {
+    "id": 13227,
+    "name": "Mures"
+  },
+  {
+    "id": 13933,
+    "name": "Neamt"
+  },
+  {
+    "id": 14365,
+    "name": "Olt"
+  },
+  {
+    "id": 14895,
+    "name": "Prahova"
+  },
+  {
+    "id": 15592,
+    "name": "Salaj"
+  },
+  {
+    "id": 16002,
+    "name": "Satu Mare"
+  },
+  {
+    "id": 16392,
+    "name": "Sibiu"
+  },
+  {
+    "id": 17391,
+    "name": "Suceava"
+  },
+  {
+    "id": 18142,
+    "name": "Teleorman"
+  },
+  {
+    "id": 18648,
+    "name": "Timis"
+  },
+  {
+    "id": 19284,
+    "name": "Tulcea"
+  },
+  {
+    "id": 19520,
+    "name": "Valcea"
+  },
+  {
+    "id": 20009,
+    "name": "Vaslui"
+  },
+  {
+    "id": 20574,
+    "name": "Vrancea"
+  }
+]
