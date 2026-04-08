@@ -1,0 +1,1406 @@
+[
+  {
+    "id": 2,
+    "validVotes": 1324,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 602,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "validVotes": 795,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 284,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 16,
+    "validVotes": 1136,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 707,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 21,
+    "validVotes": 840,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 346,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 25,
+    "validVotes": 818,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 464,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 31,
+    "validVotes": 2283,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1086,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 38,
+    "validVotes": 585,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 392,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 43,
+    "validVotes": 1192,
+    "winner": {
+      "name": "ALIANȚA PENTRU UNIREA ROMÂNILOR",
+      "shortName": "",
+      "partyColor": "#660066",
+      "votes": 540,
+      "party": {
+        "id": 28,
+        "name": "Alianța pentru Unirea Românilor",
+        "shortName": "AUR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Alian%C8%9Ba+pentru+Unirea+Rom%C3%A2nilor.jpg",
+        "color": "#660066",
+        "alias": "ALIANȚA PENTRU UNIREA ROMÂNILOR"
+      }
+    }
+  },
+  {
+    "id": 47,
+    "validVotes": 817,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 416,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 53,
+    "validVotes": 963,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 672,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 57,
+    "validVotes": 446,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 330,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 60,
+    "validVotes": 887,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 460,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 65,
+    "validVotes": 225,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 127,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 68,
+    "validVotes": 1098,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 632,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 75,
+    "validVotes": 1978,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1423,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 83,
+    "validVotes": 692,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 459,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 87,
+    "validVotes": 1130,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 509,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 91,
+    "validVotes": 1230,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 822,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 96,
+    "validVotes": 709,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 384,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 99,
+    "validVotes": 1496,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1082,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 103,
+    "validVotes": 599,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 398,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 107,
+    "validVotes": 865,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 626,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 114,
+    "validVotes": 2415,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1115,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 123,
+    "validVotes": 1127,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 613,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 128,
+    "validVotes": 869,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 374,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 133,
+    "validVotes": 513,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 456,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 140,
+    "validVotes": 1054,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 455,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 148,
+    "validVotes": 3284,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1703,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 156,
+    "validVotes": 338,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 255,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 162,
+    "validVotes": 2333,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1730,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 169,
+    "validVotes": 682,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 520,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 175,
+    "validVotes": 1573,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 831,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 183,
+    "validVotes": 1192,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 482,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 188,
+    "validVotes": 1739,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 993,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 194,
+    "validVotes": 1455,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 984,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 202,
+    "validVotes": 1770,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1212,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 208,
+    "validVotes": 918,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 222,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 215,
+    "validVotes": 407,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 201,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 220,
+    "validVotes": 9281,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 3799,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 246,
+    "validVotes": 27220,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 10667,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 296,
+    "validVotes": 7981,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 4866,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 315,
+    "validVotes": 12071,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 7073,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 337,
+    "validVotes": 812,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 365,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 342,
+    "validVotes": 395,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 341,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 348,
+    "validVotes": 354,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 216,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 353,
+    "validVotes": 2532,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 1193,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 359,
+    "validVotes": 1744,
+    "winner": {
+      "name": "ALIANȚA PENTRU UNIREA ROMÂNILOR",
+      "shortName": "",
+      "partyColor": "#660066",
+      "votes": 817,
+      "party": {
+        "id": 28,
+        "name": "Alianța pentru Unirea Românilor",
+        "shortName": "AUR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Alian%C8%9Ba+pentru+Unirea+Rom%C3%A2nilor.jpg",
+        "color": "#660066",
+        "alias": "ALIANȚA PENTRU UNIREA ROMÂNILOR"
+      }
+    }
+  },
+  {
+    "id": 368,
+    "validVotes": 3426,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1601,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 379,
+    "validVotes": 8920,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 3941,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 403,
+    "validVotes": 4984,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 2313,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 416,
+    "validVotes": 3060,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 1286,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 425,
+    "validVotes": 3676,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 2461,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 438,
+    "validVotes": 1821,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 883,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 445,
+    "validVotes": 629,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 274,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 447,
+    "validVotes": 361,
+    "winner": {
+      "name": "ALIANȚA PENTRU UNIREA ROMÂNILOR",
+      "shortName": "",
+      "partyColor": "#660066",
+      "votes": 250,
+      "party": {
+        "id": 28,
+        "name": "Alianța pentru Unirea Românilor",
+        "shortName": "AUR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Alian%C8%9Ba+pentru+Unirea+Rom%C3%A2nilor.jpg",
+        "color": "#660066",
+        "alias": "ALIANȚA PENTRU UNIREA ROMÂNILOR"
+      }
+    }
+  },
+  {
+    "id": 451,
+    "validVotes": 689,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 270,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 458,
+    "validVotes": 801,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 608,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 463,
+    "validVotes": 464,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 297,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 472,
+    "validVotes": 793,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 286,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 477,
+    "validVotes": 1506,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 621,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 483,
+    "validVotes": 779,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 389,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 487,
+    "validVotes": 1485,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 822,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 493,
+    "validVotes": 1310,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 675,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 498,
+    "validVotes": 1407,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 891,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 503,
+    "validVotes": 2782,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1606,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 511,
+    "validVotes": 921,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 457,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 520,
+    "validVotes": 1218,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 479,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 526,
+    "validVotes": 816,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 474,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 531,
+    "validVotes": 1975,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 864,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 538,
+    "validVotes": 1310,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 747,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 544,
+    "validVotes": 1385,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 686,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 549,
+    "validVotes": 1503,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 699,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 554,
+    "validVotes": 1869,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 963,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 564,
+    "validVotes": 860,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 460,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 567,
+    "validVotes": 1528,
+    "winner": {
+      "name": "ALIANȚA PENTRU UNIREA ROMÂNILOR",
+      "shortName": "",
+      "partyColor": "#660066",
+      "votes": 820,
+      "party": {
+        "id": 28,
+        "name": "Alianța pentru Unirea Românilor",
+        "shortName": "AUR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Alian%C8%9Ba+pentru+Unirea+Rom%C3%A2nilor.jpg",
+        "color": "#660066",
+        "alias": "ALIANȚA PENTRU UNIREA ROMÂNILOR"
+      }
+    }
+  },
+  {
+    "id": 575,
+    "validVotes": 921,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 435,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 580,
+    "validVotes": 2542,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 798,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 108885,
+    "validVotes": 524,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 417,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  }
+]

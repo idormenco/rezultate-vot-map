@@ -8,13 +8,15 @@
     "to-topojson": "geo2topo merged-romania.geojson > romania.topojson",
     "download-maps": "tsx download-maps.ts",
     "download-data": "tsx download-data.ts",
-    "download-counties": "tsx download-counties.ts"
+    "download-counties": "tsx download-counties.ts",
+    "generate-map": "tsx generate-map.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "packageManager": "pnpm@10.28.1",
   "dependencies": {
-    "tsx": "^4.21.0"
+    "tsx": "^4.21.0",
+    "csv-stringify": "^6.5.1"
   }
 }

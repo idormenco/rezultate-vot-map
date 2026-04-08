@@ -1,0 +1,110 @@
+[
+  {
+    "id": 12914,
+    "validVotes": 97261,
+    "winner": {
+      "name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "shortName": "",
+      "partyColor": "#ff5b77",
+      "votes": 35313,
+      "party": {
+        "id": 109,
+        "name": "ALIANȚA ELECTORALĂ PSD PNL",
+        "shortName": "PSD-PNL",
+        "logoUrl": "",
+        "color": "#ff5b77",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 12973,
+    "validVotes": 122496,
+    "winner": {
+      "name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "shortName": "",
+      "partyColor": "#ff5b77",
+      "votes": 46754,
+      "party": {
+        "id": 109,
+        "name": "ALIANȚA ELECTORALĂ PSD PNL",
+        "shortName": "PSD-PNL",
+        "logoUrl": "",
+        "color": "#ff5b77",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 13033,
+    "validVotes": 150947,
+    "winner": {
+      "name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "shortName": "",
+      "partyColor": "#ff5b77",
+      "votes": 62546,
+      "party": {
+        "id": 109,
+        "name": "ALIANȚA ELECTORALĂ PSD PNL",
+        "shortName": "PSD-PNL",
+        "logoUrl": "",
+        "color": "#ff5b77",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 13086,
+    "validVotes": 115307,
+    "winner": {
+      "name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "shortName": "",
+      "partyColor": "#ff5b77",
+      "votes": 52876,
+      "party": {
+        "id": 109,
+        "name": "ALIANȚA ELECTORALĂ PSD PNL",
+        "shortName": "PSD-PNL",
+        "logoUrl": "",
+        "color": "#ff5b77",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 13135,
+    "validVotes": 97822,
+    "winner": {
+      "name": "PARTIDUL UMANIST SOCIAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#e63939",
+      "votes": 28886,
+      "party": {
+        "id": 136,
+        "name": "PARTIDUL UMANIST SOCIAL LIBERAL",
+        "shortName": "PUSL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/2024-06/pusl.png",
+        "color": "#e63939",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 13175,
+    "validVotes": 141318,
+    "winner": {
+      "name": "ALIANȚA ELECTORALĂ PSD PNL",
+      "shortName": "",
+      "partyColor": "#ff5b77",
+      "votes": 70372,
+      "party": {
+        "id": 109,
+        "name": "ALIANȚA ELECTORALĂ PSD PNL",
+        "shortName": "PSD-PNL",
+        "logoUrl": "",
+        "color": "#ff5b77",
+        "alias": ""
+      }
+    }
+  }
+]

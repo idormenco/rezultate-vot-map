@@ -1,0 +1,110 @@
+[
+  {
+    "id": 12914,
+    "validVotes": 98100,
+    "winner": {
+      "name": "TUŢĂ GEORGE-CRISTIAN",
+      "shortName": "",
+      "partyColor": "#ff5b77",
+      "votes": 35910,
+      "party": {
+        "id": 109,
+        "name": "ALIANȚA ELECTORALĂ PSD PNL",
+        "shortName": "PSD-PNL",
+        "logoUrl": "",
+        "color": "#ff5b77",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 12973,
+    "validVotes": 122319,
+    "winner": {
+      "name": "HOPINCĂ RAREŞ",
+      "shortName": "",
+      "partyColor": "#ff5b77",
+      "votes": 52966,
+      "party": {
+        "id": 109,
+        "name": "ALIANȚA ELECTORALĂ PSD PNL",
+        "shortName": "PSD-PNL",
+        "logoUrl": "",
+        "color": "#ff5b77",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 13033,
+    "validVotes": 152713,
+    "winner": {
+      "name": "NEGOIŢĂ ROBERT SORIN",
+      "shortName": "",
+      "partyColor": "#ff5b77",
+      "votes": 82381,
+      "party": {
+        "id": 109,
+        "name": "ALIANȚA ELECTORALĂ PSD PNL",
+        "shortName": "PSD-PNL",
+        "logoUrl": "",
+        "color": "#ff5b77",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 13086,
+    "validVotes": 116122,
+    "winner": {
+      "name": "BĂLUŢĂ DANIEL",
+      "shortName": "",
+      "partyColor": "#ff5b77",
+      "votes": 69971,
+      "party": {
+        "id": 109,
+        "name": "ALIANȚA ELECTORALĂ PSD PNL",
+        "shortName": "PSD-PNL",
+        "logoUrl": "",
+        "color": "#ff5b77",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 13135,
+    "validVotes": 98679,
+    "winner": {
+      "name": "POPESCU VLAD-PIEDONE",
+      "shortName": "",
+      "partyColor": "#e63939",
+      "votes": 43292,
+      "party": {
+        "id": 136,
+        "name": "PARTIDUL UMANIST SOCIAL LIBERAL",
+        "shortName": "PUSL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/2024-06/pusl.png",
+        "color": "#e63939",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 13175,
+    "validVotes": 142371,
+    "winner": {
+      "name": "CIUCU CIPRIAN",
+      "shortName": "",
+      "partyColor": "#ff5b77",
+      "votes": 103779,
+      "party": {
+        "id": 109,
+        "name": "ALIANȚA ELECTORALĂ PSD PNL",
+        "shortName": "PSD-PNL",
+        "logoUrl": "",
+        "color": "#ff5b77",
+        "alias": ""
+      }
+    }
+  }
+]

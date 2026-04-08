@@ -1,0 +1,812 @@
+[
+  {
+    "id": 7309,
+    "validVotes": 648,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 427,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7313,
+    "validVotes": 857,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 815,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7316,
+    "validVotes": 1912,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1275,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 7321,
+    "validVotes": 1618,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 927,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7327,
+    "validVotes": 1324,
+    "winner": {
+      "name": "ASOCIAȚIA PARTIDA ROMILOR \"PRO-EUROPA\"",
+      "shortName": "",
+      "partyColor": "#afafaf",
+      "votes": 607,
+      "party": {
+        "id": 138,
+        "name": "ASOCIAȚIA PARTIDA ROMILOR \"PRO-EUROPA\"",
+        "shortName": "PR PRO-EUROPA",
+        "logoUrl": "",
+        "color": "#afafaf",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 7331,
+    "validVotes": 627,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 488,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7334,
+    "validVotes": 1206,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 1206,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7339,
+    "validVotes": 1402,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 931,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7346,
+    "validVotes": 2256,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 1960,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7352,
+    "validVotes": 648,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 648,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7356,
+    "validVotes": 1338,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 885,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7361,
+    "validVotes": 1480,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 848,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7368,
+    "validVotes": 1778,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 1357,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7375,
+    "validVotes": 748,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 513,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7379,
+    "validVotes": 412,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 345,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7382,
+    "validVotes": 373,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 258,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7385,
+    "validVotes": 1026,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 667,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 7391,
+    "validVotes": 519,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 519,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7395,
+    "validVotes": 2122,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 1757,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7400,
+    "validVotes": 1077,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 978,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7406,
+    "validVotes": 1018,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 363,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 7410,
+    "validVotes": 1185,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 623,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7415,
+    "validVotes": 756,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 756,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7419,
+    "validVotes": 418,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 379,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7424,
+    "validVotes": 585,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 585,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7428,
+    "validVotes": 715,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 715,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7431,
+    "validVotes": 532,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 480,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7436,
+    "validVotes": 22210,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 17511,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7470,
+    "validVotes": 6665,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 4905,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7487,
+    "validVotes": 1307,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 686,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7492,
+    "validVotes": 3550,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 2191,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7503,
+    "validVotes": 4037,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 2515,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7515,
+    "validVotes": 3492,
+    "winner": {
+      "name": "ALIANȚA PENTRU ÎNTORSURA BUZĂULUI - USR PNL",
+      "shortName": "",
+      "partyColor": "#01A0E4",
+      "votes": 1915,
+      "party": {
+        "id": 119,
+        "name": "ALIANȚA PENTRU ÎNTORSURA BUZĂULUI - USR PNL",
+        "shortName": "IB-USR-PNL",
+        "logoUrl": "",
+        "color": "#01A0E4",
+        "alias": ""
+      }
+    }
+  },
+  {
+    "id": 7522,
+    "validVotes": 1728,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 1383,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7529,
+    "validVotes": 841,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 541,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7533,
+    "validVotes": 979,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 979,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7539,
+    "validVotes": 1866,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 1866,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7546,
+    "validVotes": 2087,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 1109,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 7553,
+    "validVotes": 1447,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 1447,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7558,
+    "validVotes": 1925,
+    "winner": {
+      "name": "PARTIDUL NAȚIONAL LIBERAL",
+      "shortName": "",
+      "partyColor": "#F8DD1B",
+      "votes": 608,
+      "party": {
+        "id": 3,
+        "name": "Partidul Național Liberal",
+        "shortName": "PNL",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Na%C8%9Bional+Liberal.jpg",
+        "color": "#F8DD1B",
+        "alias": "PARTIDUL NAȚIONAL LIBERAL"
+      }
+    }
+  },
+  {
+    "id": 7564,
+    "validVotes": 991,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 991,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7568,
+    "validVotes": 588,
+    "winner": {
+      "name": "PARTIDUL SOCIAL DEMOCRAT",
+      "shortName": "",
+      "partyColor": "#FF0000",
+      "votes": 495,
+      "party": {
+        "id": 13,
+        "name": "Partidul Social Democrat",
+        "shortName": "PSD",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Partidul+Social+Democrat.jpg",
+        "color": "#FF0000",
+        "alias": "PARTIDUL SOCIAL DEMOCRAT"
+      }
+    }
+  },
+  {
+    "id": 7571,
+    "validVotes": 764,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 517,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7574,
+    "validVotes": 1622,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 1215,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  },
+  {
+    "id": 7582,
+    "validVotes": 2366,
+    "winner": {
+      "name": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA",
+      "shortName": "",
+      "partyColor": "#007300",
+      "votes": 1373,
+      "party": {
+        "id": 66,
+        "name": "UDMR",
+        "shortName": "UDMR",
+        "logoUrl": "https://rezultatevot-media.s3.eu-central-1.amazonaws.com/v2/Logo__Uniunea+Democrat%C4%83+a+Maghiarilor+din+Rom%C3%A2nia.jpg",
+        "color": "#007300",
+        "alias": "UNIUNEA DEMOCRATĂ MAGHIARĂ DIN ROMÂNIA"
+      }
+    }
+  }
+]

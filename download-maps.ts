@@ -1,17 +1,21 @@
 import { mkdir, readFile, writeFile } from "fs/promises";
 import path from "path";
 
+const ballotId = 114;
+
 async function loadCounties(): Promise<{ id: number, name: string }[]> {
-    const data = await readFile("./counties.json", "utf-8");
+    const data = await readFile(`./counties-${ballotId}.json`, "utf-8");
     return JSON.parse(data);
 }
 
 const BASE_URL = "https://rezultatevot-map-files.s3.eu-central-1.amazonaws.com";
-const OUTPUT_DIR = "./geojson";
+const OUTPUT_DIR = `./geojson/ballot-${ballotId}`;
 
 async function download(id: number) {
     const url = `${BASE_URL}/localities_${id}.geojson`;
-    const filePath = path.join(OUTPUT_DIR, `${id}.geojson`);
+    const filePath = path.join(OUTPUT_DIR, `ballot-${ballotId}`, `${id}.geojson`);
+
+    console.log(filePath);
 
     const res = await fetch(url);
     if (!res.ok) throw new Error(`Failed ${id}`);

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electoral map</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: grid;
+            place-items: center;
+            height: 100vh;
+        }
+
+        #svg_container {
+            width: 80vw;
+            height: 100%;
+        }
+
+        .romania {
+            width: 100%;
+            height: 100%;
+        }
+
+        .merged-romania {
+            fill: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="svg_container"></div>
+    <script type="module">
+        import "./lib/d3.v7.js";
+        import "./lib/topojson-client.js";
+
+        const canvas = { w: 10000, h: 10000 };
+
+        async function init() {
+            const romanian = await d3.json('./romania.topojson');
+            const winners = await d3.json('./results/ballot-116/winners.json');
+            const winnersMap = winners.reduce((acc, curr) => { acc[curr.localityId] = curr.winner.partyColor; return acc; }, {});
+            console.log(winnersMap);
+
+            const geoData = {};
+            Object.keys(romanian.objects).forEach(key => geoData[key] = topojson.feature(romanian, key));
+
+            const d3Projection = d3.geoIdentity()
+                .reflectY(true)
+                .fitSize([canvas.w, canvas.h], geoData['merged-romania']);
+
+            const d3Path = d3.geoPath(d3Projection);
+
+            const svgContainer = d3.select('#svg_container')
+                .append('svg')
+                .attr('viewBox', `0 0 ${canvas.w} ${canvas.h}`)
+                .classed('romania', true)
+                .on('click', downloadSVG);
+
+            Object.keys(geoData).forEach(key => {
+                const group = svgContainer.append('g').attr('class', key);
+                group.selectAll('path')
+                    .data(geoData[key].features)
+                    .enter()
+                    .append('path')
+                    .attr('d', d3Path)
+                    .attr('fill', f => winnersMap[f.properties.id])
+                    .attr('stroke', '#333');
+            });
+
+            function downloadSVG() {
+                const svg = document.querySelector('#svg_container svg');
+                const serializer = new XMLSerializer();
+                let source = serializer.serializeToString(svg);
+                if (!source.match(/^<\?xml/)) {
+                    source = '<?xml version="1.0" standalone="no"?>\r\n' + source;
+                }
+                const blob = new Blob([source], { type: 'image/svg+xml;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = 'romania-map.svg';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            }
+        }
+
+        init();
+    </script>
+</body>
+
+</html>
