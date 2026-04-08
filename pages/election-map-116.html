@@ -20,16 +20,15 @@ body { display:grid; place-items:center; height:100vh; }
 </div>
 <div id="svg_container"></div>
 <script type="module">
-import "./lib/d3.v7.js";
-import "./lib/topojson-client.js";
+import "/lib/d3.v7.js";
+import "/lib/topojson-client.js";
 
 const canvas = { w:10000, h:10000 };
 
 async function init() {
-    const romanian = await d3.json('./romania.topojson');
-    const winners = await d3.json('./results/ballot-114/winners.json');
+    const romanian = await d3.json('/romania.topojson');
+    const winners = await d3.json('/results/ballot-116/winners.json');
     const winnersMap = winners.reduce((acc, curr) => { acc[curr.localityId] = curr.winner.partyColor; return acc; }, {});
-    console.log(winnersMap);
 
     const geoData = {};
     Object.keys(romanian.objects).forEach(key => geoData[key] = topojson.feature(romanian, key));
@@ -43,8 +42,7 @@ async function init() {
     const svgContainer = d3.select('#svg_container')
         .append('svg')
         .attr('viewBox', `0 0 ${canvas.w} ${canvas.h}`)
-        .classed('romania', true)
-        .on('click', downloadSVG);
+        .classed('romania', true);
 
     Object.keys(geoData).forEach(key => {
         const group = svgContainer.append('g').attr('class', key);

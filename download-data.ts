@@ -3,7 +3,7 @@ import path from "path";
 import { stringify } from "csv-stringify/sync";
 
 const BASE_URL = "https://api.rezultatevot.ro";
-const ballotId = 114;
+const ballotId = 116;
 const OUTPUT_DIR = `./results/ballot-${ballotId}`;
 
 async function loadCounties(): Promise<{ id: number, name: string }[]> {

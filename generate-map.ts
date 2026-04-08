@@ -1,11 +1,10 @@
-import fs from "fs";
+import { mkdir, writeFile } from "fs/promises";
+import path from "path";
 
-/**
- * Generates an HTML file for the electoral map and writes it to disk.
- * @param ballotId - The ballot ID to include in the folder name
- * @param fileName - The name of the HTML file to create
- */
-export function generateHtmlFile(ballotId: string | number, fileName: string) {
+const OUTPUT_DIR = `./pages`;
+const ballotId = 116;
+
+export async function generateHtmlFile() {
     // HTML content
     const htmlContent = `<!DOCTYPE html>
 <html lang="en">
@@ -29,16 +28,15 @@ body { display:grid; place-items:center; height:100vh; }
 </div>
 <div id="svg_container"></div>
 <script type="module">
-import "./lib/d3.v7.js";
-import "./lib/topojson-client.js";
+import "/lib/d3.v7.js";
+import "/lib/topojson-client.js";
 
 const canvas = { w:10000, h:10000 };
 
 async function init() {
-    const romanian = await d3.json('./romania.topojson');
-    const winners = await d3.json('./results/ballot-${ballotId}/winners.json');
+    const romanian = await d3.json('/romania.topojson');
+    const winners = await d3.json('/results/ballot-${ballotId}/winners.json');
     const winnersMap = winners.reduce((acc, curr) => { acc[curr.localityId] = curr.winner.partyColor; return acc; }, {});
-    console.log(winnersMap);
 
     const geoData = {};
     Object.keys(romanian.objects).forEach(key => geoData[key] = topojson.feature(romanian, key));
@@ -52,8 +50,7 @@ async function init() {
     const svgContainer = d3.select('#svg_container')
         .append('svg')
         .attr('viewBox', \`0 0 \${canvas.w} \${canvas.h}\`)
-        .classed('romania', true)
-        .on('click', downloadSVG);
+        .classed('romania', true);
 
     Object.keys(geoData).forEach(key => {
         const group = svgContainer.append('g').attr('class', key);
@@ -106,10 +103,18 @@ init();
 </body>
 </html>`;
 
+    const fileName = `election-map-${ballotId}.html`;
     // Write the HTML file
-    fs.writeFileSync(fileName, htmlContent, { encoding: "utf-8" });
+    await writeFile(path.join(OUTPUT_DIR, fileName), htmlContent, { encoding: "utf-8" });
     console.log(`HTML file generated: ${fileName}`);
 }
 
-const ballotId = 114;
-generateHtmlFile(ballotId, `election-map-${ballotId}.html`);
+
+
+async function main() {
+    await mkdir(OUTPUT_DIR, { recursive: true });
+    await generateHtmlFile();
+    console.log("Done.");
+}
+
+main();
